@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Harishankar S | HR Shared Services & Analytics</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0b0d10;
+            color: #f2f2f2;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 88%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(11, 13, 16, 0.92);
+            border-bottom: 1px solid #24282e;
+            backdrop-filter: blur(12px);
+        }
+
+        .nav-inner {
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #7dd3fc;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            font-size: 14px;
+            color: #a8adb5;
+        }
+
+        .nav-links a:hover {
+            color: #7dd3fc;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 88vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            right: -180px;
+            top: 80px;
+            border: 1px solid #243746;
+            border-radius: 50%;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            right: -100px;
+            top: 155px;
+            border: 1px solid #1c4a63;
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: #9ca3af;
+            font-size: 13px;
+            margin-bottom: 30px;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            background: #4ade80;
+            border-radius: 50%;
+            box-shadow: 0 0 12px #4ade80;
+        }
+
+        .hero h1 {
+            font-size: clamp(55px, 9vw, 115px);
+            line-height: 0.9;
+            letter-spacing: -5px;
+            max-width: 850px;
+        }
+
+        .hero h1 span {
+            color: #7dd3fc;
+        }
+
+        .hero-subtitle {
+            margin-top: 32px;
+            max-width: 650px;
+            color: #a8adb5;
+            font-size: 18px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 35px;
+        }
+
+        .button {
+            padding: 13px 22px;
+            border: 1px solid #374151;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: 0.25s;
+        }
+
+        .button.primary {
+            background: #7dd3fc;
+            color: #0b0d10;
+            border-color: #7dd3fc;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+        }
+
+        /* SECTIONS */
+
+        section {
+            padding: 110px 0;
+            border-top: 1px solid #1e2228;
+        }
+
+        .section-label {
+            color: #7dd3fc;
+            font-size: 12px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .section-title {
+            font-size: 42px;
+            margin-bottom: 35px;
+        }
+
+        /* ABOUT */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+        }
+
+        .about-text {
+            color: #a8adb5;
+            font-size: 17px;
+        }
+
+        .about-card {
+            border: 1px solid #272d35;
+            padding: 30px;
+            background: #101318;
+        }
+
+        .about-card h3 {
+            color: #7dd3fc;
+            margin-bottom: 18px;
+        }
+
+        .about-card p {
+            color: #a8adb5;
+            margin-bottom: 10px;
+        }
+
+        /* EXPERIENCE */
+
+        .experience-item {
+            display: grid;
+            grid-template-columns: 180px 1fr;
+            gap: 35px;
+            padding: 35px 0;
+            border-bottom: 1px solid #252a31;
+        }
+
+        .experience-date {
+            color: #7dd3fc;
+            font-size: 13px;
+        }
+
+        .experience-content h3 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .company {
+            color: #a8adb5;
+            margin-bottom: 15px;
+        }
+
+        .experience-content p {
+            color: #9ca3af;
+            max-width: 800px;
+        }
+
+        /* PROJECTS */
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .project-card {
+            padding: 32px;
+            min-height: 230px;
+            background: #101318;
+            border: 1px solid #272d35;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            border-color: #7dd3fc;
+        }
+
+        .project-number {
+            color: #7dd3fc;
+            font-size: 13px;
+        }
+
+        .project-card h3 {
+            margin: 22px 0 12px;
+            font-size: 23px;
+        }
+
+        .project-card p {
+            color: #9ca3af;
+        }
+
+        /* SKILLS */
+
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            padding: 10px 16px;
+            border: 1px solid #303640;
+            color: #c5c9ce;
+            background: #101318;
+            font-size: 14px;
+        }
+
+        .skill:hover {
+            border-color: #7dd3fc;
+            color: #7dd3fc;
+        }
+
+        /* CONTACT */
+
+        .contact-box {
+            padding: 50px;
+            border: 1px solid #272d35;
+            background: #101318;
+            text-align: center;
+        }
+
+        .contact-box p {
+            color: #9ca3af;
+            margin: 15px auto 30px;
+            max-width: 600px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 30px 0;
+            color: #666b73;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 800px) {
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 65px;
+                letter-spacing: -3px;
+            }
+
+            .about-grid,
+            .projects {
+                grid-template-columns: 1fr;
+            }
+
+            .experience-item {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .hero {
+                min-height: 80vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="container nav-inner">
+        <div class="logo">HARI<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero">
+    <div class="container hero-content">
+
+        <div class="status">
+            <span class="dot"></span>
+            Currently working at G-P · HR Shared Services
+        </div>
+
+        <h1>
+            HARI<br>
+            <span>SHANKAR.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+            MBA Finance graduate working at the intersection of
+            HR Shared Services, business operations, technology and analytics.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="button primary">
+                Explore My Work
+            </a>
+
+            <a href="#contact" class="button">
+                Contact Me
+            </a>
+        </div>
+
+    </div>
+</header>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="container">
+
+        <div class="section-label">01 / About</div>
+
+        <h2 class="section-title">
+            A finance background.<br>
+            A growing HR-tech journey.
+        </h2>
+
+        <div class="about-grid">
+
+            <div class="about-text">
+                <p>
+                    I'm an MBA Finance graduate with experience across
+                    HR Shared Services, Finance Operations, ERP-based
+                    processes and business analytics.
+                </p>
+
+                <br>
+
+                <p>
+                    I currently work at G-P as a Support Specialist in
+                    HR Shared Services, supporting HR-related queries,
+                    customer interactions and global processes.
+                </p>
+            </div>
+
+            <div class="about-card">
+
+                <h3>What I Work With</h3>
+
+                <p>HR Shared Services</p>
+                <p>Customer & Case Management</p>
+                <p>HR Technology</p>
+                <p>Finance Operations</p>
+                <p>Data & Business Analytics</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+
+    <div class="container">
+
+        <div class="section-label">02 / Experience</div>
+
+        <h2 class="section-title">Where I've Worked</h2>
+
+
+        <div class="experience-item">
+
+            <div class="experience-date">
+                CURRENT · 3 MONTHS
+            </div>
+
+            <div class="experience-content">
+
+                <h3>Support Specialist</h3>
+
+                <div class="company">
+                    G-P · HR Shared Services
+                </div>
+
+                <p>
+                    Supporting HR-related queries and customer interactions
+                    across global regions through case management, SOPs,
+                    HR systems and country-specific processes.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="experience-item">
+
+            <div class="experience-date">
+                JUL 2025 – PRESENT
+            </div>
+
+            <div class="experience-content">
+
+                <h3>Accounts Payable Analyst</h3>
+
+                <div class="company">
+                    KP Manish Global Ingredients Pvt Ltd
+                </div>
+
+                <p>
+                    Worked across vendor management, invoice verification,
+                    reconciliations, logistics billing, rate discrepancies,
+                    duplicate cases and insurance claim lodging.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="experience-item">
+
+            <div class="experience-date">
+                2024 – 2025
+            </div>
+
+            <div class="experience-content">
+
+                <h3>Procurement & Stock Audit Intern</h3>
+
+                <div class="company">
+                    Wheels India Limited
+                </div>
+
+                <p>
+                    Gained exposure to procurement, SAP MM, vendor management,
+                    stock verification, inventory reconciliation and internal
+                    audit processes.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <div class="container">
+
+        <div class="section-label">03 / Selected Work</div>
+
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects">
+
+            <div class="project-card">
+
+                <div class="project-number">01 · MBA RESEARCH</div>
+
+                <h3>Impact of FinTech on Traditional Banking</h3>
+
+                <p>
+                    Research project exploring digital payments, online
+                    lending, customer expectations and the role of digital
+                    transformation in traditional banking.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-number">02 · CONSUMER ANALYTICS</div>
+
+                <h3>Jio Fiber Consumer Behavior Study</h3>
+
+                <p>
+                    Consumer preference study involving 200+ participants,
+                    examining satisfaction, pricing sensitivity and market
+                    penetration.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-number">03 · ANALYTICS</div>
+
+                <h3>Finance & Operations Analytics</h3>
+
+                <p>
+                    Exploring practical applications of Excel and Power BI
+                    for reporting, financial analysis and operational insights.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-number">04 · HR TECHNOLOGY</div>
+
+                <h3>HR Shared Services</h3>
+
+                <p>
+                    Building practical exposure to global HR processes,
+                    case management, customer interaction and HR technology
+                    through my current role at G-P.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <div class="container">
+
+        <div class="section-label">04 / Toolkit</div>
+
+        <h2 class="section-title">Skills & Tools</h2>
+
+        <div class="skills-grid">
+
+            <span class="skill">Excel</span>
+            <span class="skill">Power BI</span>
+            <span class="skill">Tableau</span>
+
+            <span class="skill">Workday</span>
+            <span class="skill">Zendesk</span>
+            <span class="skill">ServiceNow</span>
+            <span class="skill">Salesforce</span>
+            <span class="skill">Slack</span>
+
+            <span class="skill">SAP B1</span>
+            <span class="skill">SAP MM / S4 HANA MM</span>
+
+            <span class="skill">HR Shared Services</span>
+            <span class="skill">HR Operations</span>
+            <span class="skill">Case Management</span>
+            <span class="skill">Customer Interaction</span>
+
+            <span class="skill">ChatGPT</span>
+            <span class="skill">Gemini</span>
+            <span class="skill">Claude</span>
+            <span class="skill">NotebookLM</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="container">
+
+        <div class="contact-box">
+
+            <div class="section-label">
+                05 / Contact
+            </div>
+
+            <h2 class="section-title">
+                Let's connect.
+            </h2>
+
+            <p>
+                Interested in HR Operations, HRIS, Business Analytics,
+                Finance Operations and technology-driven roles.
+            </p>
+
+            <a href="mailto:harishankash@gmail.com" class="button primary">
+                Get In Touch
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+    © 2026 Harishankar S · Built with HTML & CSS
+</footer>
+
+
+</body>
+</html>
