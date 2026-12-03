@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Harishankar S | HR Operations & Finance Operations</title>
+
+<meta name="description" content="Harishankar S — MBA Finance graduate with experience in HR Shared Services, Vendor Management, Finance Operations, ERP processes and Business Analytics.">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    background: #f7f9fc;
+    color: #18212f;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1120px, 92%);
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255,255,255,.94);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #e7ebf2;
+}
+
+.nav-inner {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.logo span {
+    color: #5b5bd6;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    font-size: 14px;
+    color: #5b6472;
+}
+
+.nav-links a:hover {
+    color: #5b5bd6;
+}
+
+/* HERO */
+
+.hero {
+    padding: 100px 0 80px;
+    background: linear-gradient(135deg,#fff,#f4f7ff);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.4fr .6fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.kicker {
+    display: inline-block;
+    background: #eef0ff;
+    color: #5051bf;
+    padding: 7px 13px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: clamp(42px,7vw,76px);
+    line-height: 1.02;
+    letter-spacing: -3px;
+}
+
+h1 span {
+    color: #5b5bd6;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 24px 0;
+    color: #5f6877;
+    font-size: 17px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.btn {
+    padding: 12px 18px;
+    border-radius: 10px;
+    border: 1px solid #dce1ea;
+    font-weight: 700;
+    font-size: 14px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.btn.primary {
+    background: #5b5bd6;
+    color: #fff;
+    border-color: #5b5bd6;
+}
+
+.btn.primary:hover {
+    background: #4748b8;
+}
+
+/* PROFILE CARD */
+
+.profile-card {
+    background: #fff;
+    border: 1px solid #e5e9f1;
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 18px 50px rgba(43,54,80,.08);
+}
+
+.profile-card .initial {
+    width: 86px;
+    height: 86px;
+    border-radius: 22px;
+    background: #eef0ff;
+    color: #5b5bd6;
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.profile-card h3 {
+    font-size: 21px;
+}
+
+.profile-card p {
+    font-size: 14px;
+    margin: 7px 0 0;
+    color: #5f6877;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 88px 0;
+}
+
+.section-head {
+    margin-bottom: 36px;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #5b5bd6;
+    font-weight: 800;
+    font-size: 11px;
+}
+
+.section-head h2 {
+    font-size: 38px;
+    letter-spacing: -1px;
+    margin-top: 7px;
+}
+
+.section-head p {
+    color: #6b7280;
+    margin-top: 8px;
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #e5e9f1;
+    border-radius: 18px;
+    padding: 28px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #5f6877;
+}
+
+/* EXPERIENCE */
+
+.timeline {
+    position: relative;
+    margin-left: 10px;
+}
+
+.timeline:before {
+    content: "";
+    position: absolute;
+    left: 9px;
+    top: 5px;
+    bottom: 5px;
+    width: 2px;
+    background: #e1e5ed;
+}
+
+.item {
+    position: relative;
+    padding-left: 42px;
+    margin-bottom: 50px;
+}
+
+.dot {
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #fff;
+    border: 5px solid #5b5bd6;
+}
+
+.item h3 {
+    font-size: 22px;
+}
+
+.meta {
+    color: #5b5bd6;
+    font-size: 13px;
+    font-weight: 800;
+    margin: 4px 0 12px;
+}
+
+.item p,
+.item li {
+    color: #5f6877;
+}
+
+.item ul {
+    margin: 12px 0 0 20px;
+}
+
+.item li {
+    margin: 6px 0;
+}
+
+.sub-card {
+    background: #fbfcfe;
+    border: 1px solid #e9edf4;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: 15px;
+}
+
+.sub-card h4 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+/* TAGS */
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 18px;
+}
+
+.tag {
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid #dfe4ed;
+    font-size: 13px;
+    color: #475163;
+}
+
+/* INTERNSHIP / PROJECT */
+
+.project {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.project .card {
+    min-height: 240px;
+}
+
+.project .card h3 {
+    font-size: 22px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #111827;
+    color: #fff;
+    border-radius: 26px;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+
+.contact p {
+    color: #c8ced8;
+    margin-top: 8px;
+}
+
+.contact-btn {
+    background: #fff;
+    color: #111827;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+    border: 0;
+    cursor: pointer;
+}
+
+/* CONTACT POPUP */
+
+.contact-panel {
+    position: fixed;
+    inset: 0;
+    background: rgba(15,23,42,.45);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 50;
+    padding: 20px;
+}
+
+.contact-panel.open {
+    display: flex;
+}
+
+.contact-box {
+    background: #fff;
+    width: min(440px,100%);
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 25px 80px rgba(0,0,0,.2);
+}
+
+.contact-box-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.close {
+    border: 0;
+    background: #f0f2f6;
+    border-radius: 50%;
+    width: 34px;
+    height: 34px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.contact-option {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    border: 1px solid #e3e7ee;
+    border-radius: 14px;
+    margin: 10px 0;
+}
+
+.contact-option:hover {
+    border-color: #5b5bd6;
+    background: #fafaff;
+}
+
+.icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: #eef0ff;
+    color: #5b5bd6;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+}
+
+.small {
+    font-size: 12px;
+    color: #7a8390;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px 0;
+    color: #7b8492;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* MOBILE */
+
+@media(max-width:800px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero-grid,
+    .about,
+    .project {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 52px;
+    }
+
+    .contact {
+        padding: 32px;
+        display: block;
+    }
+
+    .contact-btn {
+        display: inline-block;
+        margin-top: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+<div class="container nav-inner">
+
+<a class="logo" href="#home">
+Harishankar<span>.</span>
+</a>
+
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#internship">Internship</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</div>
+
+</div>
+</nav>
+
+
+<main id="home">
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container hero-grid">
+
+<div>
+
+<span class="kicker">
+MBA FINANCE • HR SHARED SERVICES • OPERATIONS
+</span>
+
+<h1>
+Harishankar <span>S.</span>
+</h1>
+
+<p>
+MBA Finance graduate with experience across HR Shared Services,
+Finance Operations, Vendor Management and ERP-based business processes.
+Currently working as a Support Specialist at G-P, supporting global
+HR operations and customer interactions.
+</p>
+
+<div class="buttons">
+
+<a class="btn primary" href="#experience">
+View Experience
+</a>
+
+<button class="btn" onclick="openContact()">
+Let's Connect
+</button>
+
+</div>
+
+</div>
+
+
+<div class="profile-card">
+
+<div class="initial">
+HS
+</div>
+
+<h3>
+HR Operations & Finance Operations
+</h3>
+
+<p>
+Interested in HR Operations, HRIS, HR Analytics, Business Analysis,
+Finance Operations and technology-driven roles.
+</p>
+
+<div class="tags">
+
+<span class="tag">Excel</span>
+<span class="tag">Power BI</span>
+<span class="tag">ERP</span>
+<span class="tag">HR Shared Services</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="eyebrow">
+About me
+</div>
+
+<h2>
+Business, systems & people.
+</h2>
+
+<p>
+A practical mix of finance, HR operations, customer interaction and technology exposure.
+</p>
+
+</div>
+
+
+<div class="about">
+
+<div class="card">
+
+<h3>
+Professional Profile
+</h3>
+
+<p>
+I am an MBA Finance graduate with hands-on experience in HR Shared Services,
+Finance Operations, Vendor Management, ERP-based processes and business support.
+My current role at G-P has strengthened my exposure to global HR processes,
+case management, HR systems, SOP-driven work and customer interaction across regions.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+Career Direction
+</h3>
+
+<p>
+I am interested in opportunities that combine operations, analytics and technology —
+particularly HR Operations, HRIS, HR Analytics, Business Analysis, Finance Operations
+and process-focused roles where I can build deeper systems and analytical expertise.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- WORK EXPERIENCE -->
+
+<section id="experience">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="eyebrow">
+Work experience
+</div>
+
+<h2>
+Where I've worked
+</h2>
+
+</div>
+
+
+<div class="timeline">
+
+
+<!-- G-P -->
+
+<div class="item">
+
+<div class="dot"></div>
+
+<h3>
+Support Specialist — G-P
+</h3>
+
+<div class="meta">
+Current • 3 months • HR Shared Services
+</div>
+
+<p>
+Supporting HR-related queries and processes across global regions within
+a shared services environment.
+</p>
+
+<ul>
+
+<li>
+Handle HR-related cases and employee/customer interactions through support channels.
+</li>
+
+<li>
+Work with HR systems, SOPs and country-specific processes.
+</li>
+
+<li>
+Support query resolution while maintaining process accuracy and service quality.
+</li>
+
+<li>
+Build practical exposure to global HR operations and shared-services workflows.
+</li>
+
+</ul>
+
+
+<div class="sub-card">
+
+<h4>
+Tools used
+</h4>
+
+<p>
+Zendesk • ServiceNow • Workday • Salesforce • Slack • ChatGPT • Gemini • Claude • Notebook
+</p>
+
+</div>
+
+</div>
+
+
+<!-- KP MANISH -->
+
+<div class="item">
+
+<div class="dot"></div>
+
+<h3>
+Vendor Management — KP Manish Global Ingredients Pvt. Ltd.
+</h3>
+
+<div class="meta">
+July 2025 – October 2026 • Finance Operations
+</div>
+
+<p>
+Worked across vendor management and finance operations, with responsibility
+for invoice and logistics-related bill review, discrepancy identification
+and vendor coordination.
+</p>
+
+<ul>
+
+<li>
+Handled vendor invoices and logistics/transportation bills with attention
+to rates, quantities and supporting documents.
+</li>
+
+<li>
+Reviewed cases involving rate mismatches, duplicate bills, damages and
+other billing discrepancies.
+</li>
+
+<li>
+Coordinated with vendors and internal teams to resolve invoice and
+operational issues.
+</li>
+
+<li>
+Supported contract and vendor-related discussions and commercial coordination.
+</li>
+
+<li>
+Worked on marine insurance claim lodging and related documentation
+for damaged goods.
+</li>
+
+<li>
+Supported reconciliations, internal controls and finance operations
+using ERP systems.
+</li>
+
+</ul>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- INTERNSHIP -->
+
+<section id="internship">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="eyebrow">
+Internship
+</div>
+
+<h2>
+Wheels India Limited
+</h2>
+
+<p>
+Procurement and ERP-based audit exposure.
+</p>
+
+</div>
+
+
+<div class="project">
+
+
+<div class="card">
+
+<h3>
+Stock Audit
+</h3>
+
+<p>
+Gained practical exposure to stock verification and audit activities,
+including checking physical inventory against records and understanding
+controls around inventory accuracy and documentation.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+Procurement & ERP
+</h3>
+
+<p>
+Worked with the procurement function and gained exposure to SAP MM
+and ERP-based procurement workflows. Learned how purchasing, materials,
+documentation and process controls connect across the business workflow.
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECT -->
+
+<section id="projects">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="eyebrow">
+Academic project
+</div>
+
+<h2>
+SRM University — MBA Project
+</h2>
+
+</div>
+
+
+<div class="card">
+
+<h3>
+A Study on the Impact of FinTech on Traditional Banking
+</h3>
+
+<p>
+MBA research project examining how financial technology is influencing
+traditional banking, including changing customer expectations, digital
+services, technology adoption and the evolving role of conventional
+banking channels.
+</p>
+
+
+<div class="tags">
+
+<span class="tag">MBA Finance</span>
+<span class="tag">FinTech</span>
+<span class="tag">Banking</span>
+<span class="tag">Research</span>
+<span class="tag">Data Analysis</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<div class="container">
+
+<div class="section-head">
+
+<div class="eyebrow">
+Skills & tools
+</div>
+
+<h2>
+My toolkit
+</h2>
+
+</div>
+
+
+<div class="card">
+
+<div class="tags">
+
+<span class="tag">Microsoft Excel</span>
+<span class="tag">Power BI</span>
+<span class="tag">ERP Systems</span>
+
+<span class="tag">HR Operations</span>
+<span class="tag">HR Shared Services</span>
+<span class="tag">Case Management</span>
+
+<span class="tag">Vendor Management</span>
+<span class="tag">Finance Operations</span>
+
+<span class="tag">Zendesk</span>
+<span class="tag">ServiceNow</span>
+<span class="tag">Workday</span>
+<span class="tag">Salesforce</span>
+<span class="tag">Slack</span>
+
+<span class="tag">ChatGPT</span>
+<span class="tag">Google Gemini</span>
+<span class="tag">Claude</span>
+<span class="tag">Notebook</span>
+
+<span class="tag">Customer Interaction</span>
+<span class="tag">Process Documentation</span>
+<span class="tag">SOP-driven Operations</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="container">
+
+<div class="contact">
+
+<div>
+
+<div class="eyebrow" style="color:#aeb0ff">
+Let's connect
+</div>
+
+<h2>
+Open to conversations & opportunities.
+</h2>
+
+<p>
+HR Operations • HRIS • HR Analytics • Business Analysis • Finance Operations
+</p>
+
+</div>
+
+
+<button class="contact-btn" onclick="openContact()">
+Connect with me
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+© 2026 Harishankar S • Built with HTML & CSS
+</footer>
+
+
+<!-- CONTACT POPUP -->
+
+<div
+class="contact-panel"
+id="contactPanel"
+onclick="if(event.target===this)closeContact()"
+>
+
+<div class="contact-box">
+
+<div class="contact-box-top">
+
+<div>
+
+<h3>
+Choose how to connect
+</h3>
+
+<div class="small">
+Pick the channel you prefer.
+</div>
+
+</div>
+
+<button
+class="close"
+onclick="closeContact()"
+>
+×
+</button>
+
+</div>
+
+
+<!-- WHATSAPP -->
+
+<a
+class="contact-option"
+href="https://wa.me/918610781534"
+target="_blank"
+>
+
+<div class="icon">
+WA
+</div>
+
+<div>
+
+<strong>
+WhatsApp
+</strong>
+
+<div class="small">
++91 8610781534
+</div>
+
+</div>
+
+</a>
+
+
+<!-- EMAIL -->
+
+<a
+class="contact-option"
+href="mailto:harishankash@gmail.com"
+>
+
+<div class="icon">
+@
+</div>
+
+<div>
+
+<strong>
+Email
+</strong>
+
+<div class="small">
+harishankash@gmail.com
+</div>
+
+</div>
+
+</a>
+
+
+<!-- LINKEDIN -->
+
+<a
+class="contact-option"
+href="https://www.linkedin.com/in/harishankar-s-466b4b349/"
+target="_blank"
+>
+
+<div class="icon">
+in
+</div>
+
+<div>
+
+<strong>
+LinkedIn
+</strong>
+
+<div class="small">
+harishankar-s-466b4b349
+</div>
+
+</div>
+
+</a>
+
+
+</div>
+
+</div>
+
+
+<script>
+
+function openContact() {
+    document
+        .getElementById("contactPanel")
+        .classList.add("open");
+}
+
+function closeContact() {
+    document
+        .getElementById("contactPanel")
+        .classList.remove("open");
+}
+
+document.addEventListener("keydown", function(e) {
+
+    if (e.key === "Escape") {
+        closeContact();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
